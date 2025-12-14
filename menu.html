@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <title>menu</title>
+</head>
+<body>
+    <div>1. svg viewBox="0 0 300 200" width="300px" height="200px"</div>
+    <div>circle cx="150" cy="100" r="50"</div>
+    <svg class="border" viewBox="0 0 300 200" width="300px" height="200px">
+        <circle cx="150" cy="100" r="50" fill="red" />
+    </svg>
+
+    <div>2. svg viewBox="100 50 300 200" width="300px" height="200px"</div>
+    <div>circle cx="150" cy="100" r="50"</div>
+    <svg class="border" viewBox="100 50 300 200" width="300px" height="200px">
+        <circle cx="150" cy="100" r="50" fill="red" />
+    </svg>
+
+    <div>3. svg viewBox="150 100 300 200" width="300px" height="200px"</div>
+    <div>circle cx="150" cy="100" r="50"</div>
+    <svg class="border" viewBox="150 100 300 200" width="300px" height="200px">
+        <circle cx="150" cy="100" r="50" fill="red" />
+    </svg>
+
+    <div>4. svg viewBox="0 0 600 400" width="300px" height="200px"</div>
+    <div>circle cx="300" cy="150" r="100"</div>
+    <svg class="border" viewBox="0 0 600 400" width="300px" height="200px">
+        <circle cx="300" cy="150" r="100" fill="red" />
+    </svg>
+
+    <div>5. svg viewBox：なし、viewport：なし</div>
+    <svg class="border">
+        <circle cx="150" cy="100" r="50" fill="red" />
+    </svg>
+
+    <div>6. svg viewBox：なし、viewport：あり</div>
+    <svg class="border" width="300" height="200">
+        <circle cx="150" cy="100" r="50" fill="red" />
+    </svg>
+
+    <div>7. svg viewBox：あり、viewport：なし</div>
+    <svg class="border" viewBox="0 0 300 200">
+        <circle cx="150" cy="100" r="50" fill="red" />
+    </svg>
+
+    <div>8. svg viewBox：あり、viewport：あり</div>
+    <svg class="border" viewBox="0 0 300 200" width="300px" height="100px">
+        <circle cx="150" cy="100" r="50" fill="red" />
+    </svg>
+</body>
+</html>
